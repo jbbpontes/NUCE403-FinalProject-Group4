@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<plots>
+  <!--Mid-core material cross-section-->
+  <plot id="1" name="Mid-core material cross-section" filename="mid_core" color_by="material" type="slice" basis="xy">
+    <pixels>1400 1400</pixels>
+    <background>244 247 250</background>
+    <origin>0.0 0.0 125.0</origin>
+    <width>300.0 300.0</width>
+    <color id="6" rgb="39 154 214"/>
+    <color id="7" rgb="111 121 132"/>
+    <color id="8" rgb="39 47 54"/>
+    <color id="9" rgb="174 179 188"/>
+    <color id="10" rgb="246 156 52"/>
+    <color id="11" rgb="227 238 246"/>
+    <color id="12" rgb="34 50 64"/>
+    <color id="14" rgb="177 126 100"/>
+  </plot>
+</plots>

@@ -1,0 +1,25 @@
+ =======================>     TIMING STATISTICS     <=======================
+
+ Total time for initialization     = 8.6863e+02 seconds
+   Reading cross sections          = 1.0618e+02 seconds
+ Total time in simulation          = 5.5252e+04 seconds
+   Time in transport only          = 5.4473e+04 seconds
+   Time in inactive batches        = 1.0198e+03 seconds
+   Time in active batches          = 5.4232e+04 seconds
+   Time synchronizing fission bank = 3.9539e+02 seconds
+     Sampling source sites         = 3.7106e+02 seconds
+     SEND/RECV source sites        = 2.4318e+01 seconds
+   Time accumulating tallies       = 6.7657e+00 seconds
+   Time writing statepoints        = 2.6490e-01 seconds
+ Total time for finalization       = 1.2483e-02 seconds
+ Total time elapsed                = 5.6124e+04 seconds
+ Calculation Rate (inactive)       = 19612.3 particles/second
+ Calculation Rate (active)         = 8850.8 particles/second
+
+ ============================>     RESULTS     <============================
+
+ k-effective (Collision)     = 1.11577 +/- 0.00007
+ k-effective (Track-length)  = 1.11578 +/- 0.00008
+ k-effective (Absorption)    = 1.11569 +/- 0.00005
+ Combined k-effective        = 1.11570 +/- 0.00005
+ Leakage Fraction            = 0.13469 +/- 0.00002
